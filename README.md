@@ -1,29 +1,46 @@
-# Abhinav Singhal
+<h1 align="center">Abhinav Singhal</h1>
+<h3 align="center">Aspiring Full-Stack Developer (MERN)</h3>
 
-### Aspiring Full-Stack Developer (MERN)
+<p align="center">
+  <img src="https://img.shields.io/badge/Full--Stack-Developer-339933?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MERN-Stack-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/CSE-2028-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ghaziabad-India-8A2BE2?style=for-the-badge" />
+</p>
 
-📍 Ghaziabad, India  
-🎓 B.Tech CSE-AIML (Graduating 2028)  
-📧 abhinavsinghal283@gmail.com  
+<p align="center">
+  <a href="mailto:abhinavsinghal283@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/abhinav-singhal-69a3b7266/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://abhinav7506.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=flat-square" />
+  </a>
+  <a href="https://drive.google.com/file/d/1xS9qMCccG5NuJuHnMMqJ-MM89B_SkB5J/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Resume-View-success?style=flat-square" />
+  </a>
+</p>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I am an aspiring Full-Stack Developer focused on building scalable, user-centric web applications.  
-I enjoy designing clean frontend experiences and building structured backend systems that solve real-world problems.
+I am a B.Tech CSE student (Graduating 2028) focused on becoming a strong Full-Stack Developer.  
+I enjoy building scalable web applications that combine clean frontend experiences with well-structured backend systems.
 
-Currently strengthening my backend development skills while actively working on full-stack projects that emphasize performance, reliability, and clean architecture.
+Currently strengthening backend fundamentals and system design concepts while actively developing production-oriented projects.
 
 ---
 
-## Tech Stack
+## 🛠 Tech Stack
 
 ### Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 ---
 
@@ -37,15 +54,15 @@ Currently strengthening my backend development skills while actively working on 
 ---
 
 ### Backend
-![Flask](https://img.shields.io/badge/Flask-FFFFFF?style=for-the-badge&logo=flask&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-FFFFFF?style=for-the-badge&logo=express&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-FFFFFF?style=for-the-badge&logo=flask&logoColor=black)
 
 ---
 
 ### Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
 
@@ -59,7 +76,7 @@ Currently strengthening my backend development skills while actively working on 
 
 ---
 
-## Featured Project
+## 🚀 Featured Project
 
 ### AASRA — Donation Management Platform
 
@@ -74,40 +91,33 @@ React.js, Vite, Tailwind CSS, Framer Motion, React Router, Razorpay, Python, Fas
 
 ---
 
-## Achievements & Certifications
+## 🏆 Achievements
 
-- Secured 2nd Position in WebWizard - A Web Designing Competion 
-- Strong foundation in Data Structures & Backend Fundamentals 
-- Actively building production-ready full-stack applications  
-- Advanced MySQL Functions – Up Grad 
-
----
-
-## Currently Learning
-
-- Node.js  
-- Express.js  
-- Advanced backend architecture & REST APIs  
+- Secured **2nd Position** in *WebWizard – Web Designing Competition*  
+- Strong foundation in **Data Structures & Backend Fundamentals**  
+- Advanced MySQL Functions Certification – UpGrad  
+- Actively building structured, production-ready applications  
 
 ---
 
-## Connect With Me
+## 📚 Currently Learning
 
-🔗 GitHub: https://github.com/Abhinav7506  
-🔗 LinkedIn: https://www.linkedin.com/in/abhinav-singhal-69a3b7266/  
-🌐 Portfolio: https://abhinav7506.github.io/Portfolio/  
-📄 Resume: https://drive.google.com/file/d/1xS9qMCccG5NuJuHnMMqJ-MM89B_SkB5J/view?usp=sharing  
+- Node.js & Express.js (Advanced Concepts)  
+- Backend architecture & REST API design  
+- Writing scalable and maintainable server-side code  
+
+---
 
 <!-- 🔗 LeetCode: Add link here in future -->
 
 ---
 
-## Quote
+## 💬 Quote
 
 > “Consistency compounds. Small improvements every day build strong systems.”
 
 ---
 
-## Fun Fact
+## ⚡ Fun Fact
 
-I enjoy breaking down complex systems into structured components and building them back in a cleaner, more scalable way.
+I enjoy deconstructing complex systems into smaller components and rebuilding them in a cleaner, more scalable way.
