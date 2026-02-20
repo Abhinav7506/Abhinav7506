@@ -4,7 +4,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Full--Stack-Developer-339933?style=for-the-badge" />
   <img src="https://img.shields.io/badge/MERN-Stack-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/CSE-2028-00599C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CSE(AIML)-2028-00599C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Ghaziabad-India-8A2BE2?style=for-the-badge" />
 </p>
 
@@ -27,7 +27,7 @@
 
 ## 👨‍💻 About Me
 
-I am a B.Tech CSE student (Graduating 2028) focused on becoming a strong Full-Stack Developer.  
+I am a B.Tech CSE-AIML student (Graduating 2028) focused on becoming a strong Full-Stack Developer.  
 I enjoy building scalable web applications that combine clean frontend experiences with well-structured backend systems.
 
 Currently strengthening backend fundamentals and system design concepts while actively developing production-oriented projects.
